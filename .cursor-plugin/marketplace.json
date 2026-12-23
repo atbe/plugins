@@ -2162,6 +2162,11 @@
       "name": "opentracks",
       "source": "third_party/opentracks",
       "description": "Search the OpenTracks over 19,000 tracks and 1,200 SFX directly. Describe your project, the mood you're after, or the sound you need. For example, ask for three calm piano tracks for a product video or a short SFX for a game menu. A paid OpenTracks membership is required to use this plugin."
+    },
+    {
+      "name": "inference",
+      "source": "third_party/inference",
+      "description": "Connect to Inference.net to compare open-weight models and token prices, plan and manage dedicated GPU deployments, review team credit balance and billing history, and inspect inference requests. Authenticates over OAuth 2.1 with project-scoped read-only or read+write access."
     }
   ]
 }
